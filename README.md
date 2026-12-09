@@ -379,3 +379,7 @@ Apache-2.0
 **日本語**: リリースの CI が Windows 用 `.exe` インストーラーを作るようにしました。既存のリリースには未添付で、インストールの実機試験は未実施です。同じ AppId(製品識別子)を保つので、新しい版を入れると旧版はその場で置き換わります。アンインストールは `{app}` フォルダーごと消さず、利用者のデータと設定を残します。
 
 **English**: The release CI now builds a Windows `.exe` installer. It is not attached to existing releases and has not been install-tested. The AppId (product id) is stable, so installing a newer version replaces the old one in place. Uninstall no longer deletes the whole app folder, so user data and settings are kept.
+
+## 2026-12-09 依存更新 / Dependency update
+**日本語**: url 2.5.9・serde_json 1.0.157 へ lock を更新(RUSTSEC-2026-0592/0649/0650/0659)。cargo check 成功。本番の入れ替えは未実施。
+**English**: Updated lockfiles to url 2.5.9 and serde_json 1.0.157. cargo check passes. No production swap yet.
