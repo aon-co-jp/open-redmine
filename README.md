@@ -385,3 +385,7 @@ Apache-2.0
 ## 2026-12-09 依存更新 / Dependency update
 **日本語**: url 2.5.9・serde_json 1.0.157 へ lock を更新(RUSTSEC-2026-0592/0649/0650/0659)。cargo check 成功。本番の入れ替えは未実施。
 **English**: Updated lockfiles to url 2.5.9 and serde_json 1.0.157. cargo check passes. No production swap yet.
+
+## DUAL DB
+
+Dual storage with aruaru-db and MongoDB is planned.
